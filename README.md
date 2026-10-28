@@ -3,7 +3,8 @@
 ## TOC
 <p>
   <a href="#0923-unity-animation"><strong>0923 Unity Animation</strong></a> ·
-  <a href="#1007-xr-locomotion"><strong>1007 XR Locomotion</strong></a>
+  <a href="#1007-xr-locomotion"><strong>1007 XR Locomotion</strong></a> ·
+  <a href="#1028-3d-ui-gesture"><strong>1028 3D UI Gesture</strong></a>
 </p>
 
 ## 0923 Unity Animation
@@ -17,3 +18,9 @@
 <img alt="XR Locomotion" src="/img/xr locomotion.gif">
 
 ### [Unity XR Locomotion Demo Video](https://youtu.be/1plslKs46qk)
+
+## 1028 3D UI Gesture
+
+<img alt="3D UI Gesture" src="/img/3d ui gesture.gif">
+
+### [Unity 3D UI Gesture Demo Video](https://youtu.be/3OYMk7dbAzI)
